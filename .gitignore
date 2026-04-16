@@ -1,0 +1,32 @@
+# Global ignores
+
+# Node
+node_modules/
+
+# Environment
+.env
+.env.*
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Build folders
+dist/
+build/
+web-build/
+
+# Expo
+.expo/
+.expo-shared/
+
+# Temp
+*.tmp
+*.temp
